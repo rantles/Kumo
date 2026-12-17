@@ -1,0 +1,2 @@
+# Kumo
+A simple tamagotchi!
